@@ -149,4 +149,12 @@ theorem mat2_hadamard_triple_not_skew :
       let P := mmul (mmul (mat2 a1 b1 c1 d1) (mat2 a2 b2 c2 d2)) (mtrans (mat2 a3 b3 c3 d3))
       ¬(P 0 0 = 0 ∧ P 1 1 = 0 ∧ P 0 1 + P 1 0 = 0) := by decide
 
+theorem mat2_hadamard_prod_nonzero :
+    ∀ a1 b1 c1 d1 a2 b2 c2 d2 : Bool,
+      rowInner2 a1 b1 c1 d1 = 0 →
+      rowInner2 a2 b2 c2 d2 = 0 →
+      let P := mmul (mat2 a1 b1 c1 d1) (mtrans (mat2 a2 b2 c2 d2))
+      ¬(P 0 0 = 0 ∧ P 0 1 = 0 ∧ P 1 0 = 0 ∧ P 1 1 = 0) := by decide
+
 end MultipartiteTraceNorm
+

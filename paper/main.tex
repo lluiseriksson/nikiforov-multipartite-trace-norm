@@ -44,9 +44,13 @@
 \maketitle
 
 \begin{abstract}
-Let $\mathcal{C}_r, \mathcal{H}_r, \mathcal{R}_r, \mathcal{S}_r$ denote the classes of complex, Hermitian, real, and real symmetric $r$-partite square matrices $A$ with $\maxnorm{A} \le 1$, and let $c_r, h_r, r_r, s_r$ be their asymptotic maximal normalized trace norms $\lim_{n\to\infty} \max_{A} \trnorm{A} n^{-3/2}$ introduced by Nikiforov (2015, 2016). Nikiforov proved the universal upper bound $c_r \le \sqrt{1 - 1/r}$, established equality when $r$ is the order of a conference matrix, and posed the determination of $c_3$ (Problem~13 of Nikiforov 2015; Problem~2.19 of Nikiforov 2016), together with the general $r$-partite graph energy and Schatten $p$-norm problems (Problems~2.14, 2.17, and~4.43 of Nikiforov 2016).
+Let $\mathcal{C}_r, \mathcal{H}_r, \mathcal{R}_r, \mathcal{S}_r$ denote the classes of complex, Hermitian, real, and real symmetric $r$-partite square matrices $A$ with $\maxnorm{A} \le 1$, and let $c_r, h_r, \rho_r, s_r$ be their asymptotic maximal normalized trace norms $\lim_{n\to\infty} \max_{A} \trnorm{A} n^{-3/2}$ introduced by Nikiforov (2015, 2016). Nikiforov proved the universal upper bound $c_r \le \sqrt{1 - 1/r}$, established equality when $r$ is the order of a conference matrix, and posed the determination of $c_3$ (Problem~13 of Nikiforov 2015; Problem~2.19 of Nikiforov 2016), along with the $r$-partite graph trace and Schatten $p$-norm problems (Problems~2.14 and~4.43) and the characterization of equality matrices (Problem~2.17).
 
-We resolve these questions across four complementary results. First, for every integer $r \ge 2$, an explicit rank-$1$ discrete Fourier block construction of order $r(r-1)$ yields an exact Hermitian $r$-partite matrix $A$ satisfying $A^2 = (r-1)^2 I_{r(r-1)}$, proving $c_r = h_r = \sqrt{1 - 1/r}$ and determining the exact Schatten $p$-norm limits for all $p \in [1, 2]$ and all $r \ge 2$. In particular, $c_3 = h_3 = \sqrt{2/3}$. Second, replacing the Fourier matrix by a real Hadamard matrix of order $r - 1$ gives $r_r = s_r = \sqrt{1 - 1/r}$ for every $r = h + 1$ with $h$ a real Hadamard order; at $r = 3$, an explicit $6 \times 6$ real symmetric tripartite matrix $A_6$ with $A_6^2 = 4 I_6$ proves $r_3 = s_3 = \sqrt{2/3}$ and settles the asymptotic maximal trace and Schatten $p$-norms ($1 \le p < 2$) of tripartite simple graphs at $\frac{1}{2}\sqrt{2/3} = 1/\sqrt{6}$. Third, we introduce two new real symmetric constructions: a Monomial-Hadamard Lift from Butson matrices $BH(r-1, 2^t)$ (unconditionally resolving all $r = q + 1 \equiv 3 \pmod 4$ with $q$ a real symmetric conference order, such as $r = 7, 11, 15, 19$) and an Anticommuting-Diagonal (Golden) Doubling theorem via an explicit $8 \times 8$ commuting Hadamard-bipartite pair, resolving all $r = 2s \equiv 4 \pmod 8$ for real symmetric conference orders $s$ (including $r = 4$ at order $32$ and $r = 12$ at order $96$) as well as infinitely many orders $r = 2^{t+1} + 2 \equiv 2 \pmod 4$ (such as $r = 34, 130, 2050$) for which real symmetric conference matrices are provably impossible by Belevitch's theorem. Fourth, addressing Problem~2.17, we determine the exact minimum equality order $n_{\min}(3) = 6$ in all four matrix classes, prove general real parity obstructions, and give an elementary proof that no $8 \times 8$ real symmetric $4$-partite equality matrix exists despite non-symmetric realization at orders $4$ and $8$.
+This paper completely resolves Problem~13 / Problem~2.19 and determines $c_r$ and $h_r$ for every integer $r \ge 2$, while making substantial asymptotic and structural progress on Problems~2.14, 2.17, and~4.43:
+(1)~For every $r \ge 2$, an explicit rank-$1$ discrete Fourier block construction of order $r(r-1)$ yields an exact Hermitian $r$-partite equality matrix $A$ with $A^2 = (r-1)^2 I_{r(r-1)}$, proving $c_r = h_r = \sqrt{1 - 1/r}$ and establishing the exact Schatten $p$-norm limits for all $p \in [1, 2]$ and all $r \ge 2$. In particular, $c_3 = h_3 = \sqrt{2/3}$.
+(2)~Replacing the Fourier matrix by a real Hadamard matrix of order $r - 1$ proves $\rho_r = s_r = \sqrt{1 - 1/r}$ whenever $r - 1$ is a real Hadamard order; at $r = 3$, an explicit $6 \times 6$ real symmetric matrix $A_6$ with $A_6^2 = 4 I_6$ proves $\rho_3 = s_3 = \sqrt{2/3}$ and determines the leading asymptotic constant $\frac{1}{2}\sqrt{2/3} = 1/\sqrt{6}$ for the maximal trace and Schatten $p$-norms ($1 \le p < 2$) of tripartite simple graphs.
+(3)~Two further real symmetric mechanisms, a Monomial-Hadamard Lift from Butson matrices $BH(r-1, 2^t)$ and an Anticommuting-Diagonal (Golden) Doubling theorem via an explicit $8 \times 8$ commuting Hadamard-bipartite gadget, establish $s_r = \sqrt{1 - 1/r}$ and the corresponding leading $r$-partite graph norm constant $\frac{1}{2}\sqrt{1 - 1/r}$ ($1 \le p < 2$) for infinite families in all four residue classes modulo $4$, including $r = 4, 7, 11, 12, 15, 19, 20$ and infinitely many orders $r = 2^{t+1} + 2 \equiv 2 \pmod 4$ (such as $r = 34, 130, 514, 2050$) where real symmetric conference matrices are provably impossible by Belevitch's theorem. For general $r$-partite graphs, exact finite-$n$ maxima and the orders $r = 8, 16, 22, \dots$ remain open.
+(4)~Toward Problem~2.17, we prove that the exact minimum equality order for $r = 3$ is $n_{\min}(3) = 6$ in all four matrix classes, establish general real parity obstructions, and give a complete elementary proof that no $8 \times 8$ real symmetric $4$-partite equality matrix exists despite non-symmetric realization at orders $4$ and $8$.
 \end{abstract}
 
 \section{Introduction}
@@ -57,12 +61,18 @@ For an $n \times n$ complex matrix $A$ with singular values $\sigma_1(A) \ge \cd
 An $n \times n$ matrix $A$ is \emph{$r$-partite} if there exists a partition $[n] = N_1 \cup \cdots \cup N_r$ such that the principal submatrix $A[N_i, N_i]$ is zero for every $i \in [r]$. Write $\maxnorm{A} = \max_{i,j} |a_{ij}|$. For each $r \ge 2$, let $\mathcal{C}_r, \mathcal{H}_r, \mathcal{R}_r, \mathcal{S}_r$ denote the classes of complex, Hermitian, real, and real symmetric $r$-partite matrices $A$ with $\maxnorm{A} \le 1$, and let $\mathcal{C}_r(n), \mathcal{H}_r(n), \mathcal{R}_r(n), \mathcal{S}_r(n)$ be their subclasses of order $n$.
 \end{definition}
 
-For $p \in [1, 2]$ and $X \in \{\mathcal{C}, \mathcal{H}, \mathcal{R}, \mathcal{S}\}$, define
+For $p \in [1, 2]$, define
 \begin{align*}
-x_{r,p}(n) &:= \max \{ \spnorm{A}{p} : A \in X_r(n) \}, \\
-g_{r,p}(n) &:= \max \{ \spnorm{G}{p} : G \text{ is an } r\text{-partite simple graph of order } n \},
+c_{r,p}(n) &:= \max \{ \spnorm{A}{p} : A \in \mathcal{C}_r(n) \}, &
+h_{r,p}(n) &:= \max \{ \spnorm{A}{p} : A \in \mathcal{H}_r(n) \}, \\
+\rho_{r,p}(n) &:= \max \{ \spnorm{A}{p} : A \in \mathcal{R}_r(n) \}, &
+s_{r,p}(n) &:= \max \{ \spnorm{A}{p} : A \in \mathcal{S}_r(n) \},
 \end{align*}
-and write $c_r(n), h_r(n), r_r(n), s_r(n), g_r(n)$ when $p = 1$. Nikiforov~\cite[Theorem~2, Theorem~12]{Nikiforov2015} and~\cite[Theorems~2.16, 4.40, Corollary~4.46]{Nikiforov2016} proved that for all $n \ge r \ge 2$ and $p \in [1, 2]$,
+and
+\[
+g_{r,p}(n) := \max \{ \spnorm{G}{p} : G \text{ is an } r\text{-partite simple graph of order } n \},
+\]
+writing $c_r(n), h_r(n), \rho_r(n), s_r(n), g_r(n)$ when $p = 1$ (note that Nikiforov~\cite{Nikiforov2015} wrote $r_k(n)$ and $r_k$ in place of $\rho_r(n)$ and $\rho_r$; we use $\rho_r$ to avoid index collision with $r$). Nikiforov~\cite[Theorem~2, Theorem~12]{Nikiforov2015} and~\cite[Theorems~2.16, 4.40, Corollary~4.46]{Nikiforov2016} proved that for all $n \ge r \ge 2$ and $p \in [1, 2]$,
 \begin{equation}\label{eq:upper-matrix}
 \spnorm{A}{p} \le n^{1/2 + 1/p} \sqrt{1 - \frac{1}{r}} \qquad (A \in \mathcal{C}_r(n)),
 \end{equation}
@@ -74,20 +84,28 @@ Furthermore, Nikiforov~\cite[Theorem~12]{Nikiforov2015} proved that the four asy
 \begin{align*}
 c_r &:= \lim_{n\to\infty} c_r(n) n^{-3/2}, &
 h_r &:= \lim_{n\to\infty} h_r(n) n^{-3/2}, \\
-r_r &:= \lim_{n\to\infty} r_r(n) n^{-3/2}, &
+\rho_r &:= \lim_{n\to\infty} \rho_r(n) n^{-3/2}, &
 s_r &:= \lim_{n\to\infty} s_r(n) n^{-3/2}
 \end{align*}
-exist and satisfy $s_r \le r_r \le c_r \le \sqrt{1 - 1/r}$ and $s_r \le h_r \le c_r \le \sqrt{1 - 1/r}$. Using Kronecker products $C \otimes H$ of a conference matrix $C$ of order $r$ with a Hadamard matrix $H$ of order $k$, Nikiforov proved $c_r = \sqrt{1 - 1/r}$ when $r$ is the order of a complex conference matrix, and $s_r = \sqrt{1 - 1/r}$ (together with matching graph lower bounds up to the linear term) when $r$ is the order of a real symmetric conference matrix~\cite[Theorems~2.18, 2.22, 4.41, 4.47]{Nikiforov2016}. Because no conference matrix of order $3$ exists, Nikiforov highlighted the following open problems:
+exist and satisfy $s_r \le \rho_r \le c_r \le \sqrt{1 - 1/r}$ and $s_r \le h_r \le c_r \le \sqrt{1 - 1/r}$. Using Kronecker products $C \otimes H$ of a conference matrix $C$ of order $r$ with a Hadamard matrix $H$ of order $k$, Nikiforov~\cite[Theorems~2.18, 2.22, 4.41, 4.47]{Nikiforov2016} proved:
+\begin{itemize}
+\item $c_r = \sqrt{1 - 1/r}$ whenever $r$ is the order of a complex conference matrix, and $\rho_r = \sqrt{1 - 1/r}$ whenever $r$ is the order of a real conference matrix (symmetric or skew-symmetric, thus covering skew-conference orders $r \equiv 0 \pmod 4$ in $\mathcal{R}_r$ and $\mathcal{C}_r$);
+\item $s_r = \sqrt{1 - 1/r}$ and matching graph lower bounds up to the linear term whenever $r$ is the order of a \emph{real symmetric} conference matrix.
+\end{itemize}
+Because no real conference matrix exists for any odd order $r \ge 3$ (and no conference matrix of order $3$ exists even over $\C$), and real symmetric conference matrices require $r \equiv 2 \pmod 4$ with $r - 1$ a sum of two squares (Belevitch~\cite{Belevitch1950}; van~Lint and Seidel~\cite{vanLintSeidel1966}), Nikiforov's $C \otimes H$ method left open every odd $r \ge 3$ in all four matrix classes, and left open every $r \equiv 0 \pmod 4$ and all non-conference orders $r \equiv 2 \pmod 4$ in the real symmetric class $\mathcal{S}_r$ and for simple $r$-partite graphs (where Nikiforov obtained only approximate general lower bounds in~\cite[Propositions~14 and~15]{Nikiforov2015}). Nikiforov highlighted four open problems:
 \begin{itemize}
 \item \textbf{Problem~13~\cite{Nikiforov2015} / Problem~2.19~\cite{Nikiforov2016}:} Find $c_3 = \lim_{n\to\infty} c_3(n) n^{-3/2}$.
 \item \textbf{Problem~1~\cite{Nikiforov2015} / Problems~2.14 and~4.43~\cite{Nikiforov2016}:} Determine the maximal trace norm and Schatten $p$-norms ($1 \le p < 2$) of $r$-partite simple graphs of order $n$.
-\item \textbf{Problem~2.17~\cite{Nikiforov2016}:} Give a constructive characterization of $r$-partite $n \times n$ matrices $A$ with $\maxnorm{A} \le 1$ achieving equality in~\eqref{eq:upper-matrix}.
+\item \textbf{Problem~2.17~\cite{Nikiforov2016}:} Give a constructive characterization of all $r$-partite $n \times n$ matrices $A$ with $\maxnorm{A} \le 1$ achieving equality in~\eqref{eq:upper-matrix}.
 \end{itemize}
-Because real symmetric conference matrices exist only for certain orders $r \equiv 2 \pmod 4$ with $r - 1$ a sum of two squares (Belevitch~\cite{Belevitch1950}; van~Lint and Seidel~\cite{vanLintSeidel1966}), Nikiforov's method left open every odd $r \ge 3$, every $r \equiv 0 \pmod 4$, and all non-conference orders $r \equiv 2 \pmod 4$, obtaining only approximate general bounds in~\cite[Propositions~14 and~15]{Nikiforov2015}.
+
+\subsection{Related Literature and Prior-Art Context}
+
+From the perspective of combinatorial design theory (Geramita and Seberry~\cite{GeramitaSeberry1979}; Craigen and Kharaghani~\cite{CraigenKharaghani2006}; Ionin and Kharaghani~\cite{IoninKharaghani2006}), a real symmetric equality matrix $A \in \mathcal{S}_r(rm)$ satisfying $A^2 = (r-1)m I_{rm}$ is precisely a symmetric weighing matrix $W(rm, (r-1)m)$ whose zero pattern is $I_r \otimes J_m$, equivalently an orthogonal signing of the complete regular $r$-partite graph $K_{r \times m}$. Orthogonal signings of complete multipartite graphs have also appeared as partner matrices in the study of thin divisible design graphs (where Kronecker products of symmetric conference matrices and Hadamard matrices are standard). Note that Bush-type Hadamard matrices $H$ of order $r^2$ (with diagonal blocks $J_r$ and zero row/column sums in off-diagonal blocks) yield $A = H - I_r \otimes J_r$ satisfying $A^2 = r^2 I_{r^2} - r (I_r \otimes J_r)$, which has $r$ zero eigenvalues and achieves only $\trnorm{A} = (1 - 1/r) n^{3/2} < \sqrt{1 - 1/r}\, n^{3/2}$. A review of the literature citing Nikiforov~\cite{Nikiforov2015,Nikiforov2016} through December 2026 indicates that Problem~13 / Problem~2.19 ($c_3$) and the general non-conference constructions for $c_r, h_r, s_r$ presented here remained unresolved.
 
 \subsection{Summary of Main Results}
 
-The key observation enabling our constructions is that equality in~\eqref{eq:upper-matrix} does not require part size $m = 1$ (conference matrices) or full-rank off-diagonal blocks. By allowing structured low-rank or block-coupled off-diagonal blocks of size $m \times m$, we bypass conference matrix obstructions completely over $\C$ and $\mathcal{H}_r$, and across all four residue classes modulo $4$ over $\mathcal{S}_r$ and simple $r$-partite graphs.
+The central structural insight is that equality in~\eqref{eq:upper-matrix} does not require part size $m = 1$ (conference matrices) or full-rank off-diagonal blocks. By allowing structured low-rank or block-coupled off-diagonal blocks of size $m \times m$, we completely resolve Problem~13 / Problem~2.19 and determine $c_r = h_r = \sqrt{1 - 1/r}$ for every $r \ge 2$, determine the asymptotic maximal graph norms for $r = 3$ and for infinite families in every residue class modulo $4$, and establish new finite-order obstructions toward Problem~2.17.
 
 \begin{theorem}[All-$r$ Complex and Hermitian Resolution]\label{thm:complex-all-r}
 For every integer $r \ge 2$, there exists an explicit Hermitian $r$-partite matrix $A \in \mathcal{H}_r(r(r-1))$ with $|a_{uv}| = 1$ outside its $r$ diagonal blocks of size $(r-1) \times (r-1)$ such that $A^2 = (r-1)^2 I_{r(r-1)}$. Consequently, for every integer $r \ge 2$ and every $p \in [1, 2]$:
@@ -98,30 +116,49 @@ For every integer $r \ge 2$, there exists an explicit Hermitian $r$-partite matr
 \end{enumerate}
 \end{theorem}
 
-\begin{theorem}[Rank-$1$ Real Hadamard Family and Complete Tripartite Graph Limit]\label{thm:real-rank1}
-Suppose $h = r - 1 \ge 1$ is the order of a real Hadamard matrix $H_h$. Then there exists an explicit real symmetric $r$-partite $(\pm 1)$-matrix $A \in \mathcal{S}_r(r(r-1))$ with $A^2 = (r-1)^2 I_{r(r-1)}$. Consequently, $r_r = s_r = \sqrt{1 - 1/r}$ and
+\begin{theorem}[Rank-$1$ Real Hadamard Family and Tripartite Graph Limit]\label{thm:real-rank1}
+Suppose $h = r - 1 \ge 1$ is the order of a real Hadamard matrix $H_h$. Then there exists an explicit real symmetric $r$-partite $(\pm 1)$-matrix $A \in \mathcal{S}_r(r(r-1))$ with $A^2 = (r-1)^2 I_{r(r-1)}$. Consequently, $\rho_r = s_r = \sqrt{1 - 1/r}$ and
 \[
 \lim_{n\to\infty} \frac{g_{r,p}(n)}{n^{1/2 + 1/p}} = \frac{1}{2}\sqrt{1 - \frac{1}{r}} \qquad \text{for every } p \in [1, 2).
 \]
-In particular, at $r = 3$, the explicit $6 \times 6$ real symmetric tripartite matrix $A_6$ with $A_6^2 = 4 I_6$ yields $r_3 = s_3 = \sqrt{2/3}$ and $\lim_{n\to\infty} g_{3,p}(n) n^{-(1/2 + 1/p)} = \frac{1}{2}\sqrt{2/3} = 1/\sqrt{6}$ for all $p \in [1, 2)$, with explicit finite-order lower bound $g_{3,p}(n) \ge \frac{1}{2} n^{1/2 + 1/p}\sqrt{2/3} - \frac{2}{3} n$ whenever $n = 6k$ for a real symmetric Hadamard order $k$.
+In particular, at $r = 3$, the explicit $6 \times 6$ real symmetric tripartite matrix $A_6$ with $A_6^2 = 4 I_6$ yields $\rho_3 = s_3 = \sqrt{2/3}$ and $\lim_{n\to\infty} g_{3,p}(n) n^{-(1/2 + 1/p)} = \frac{1}{2}\sqrt{2/3} = 1/\sqrt{6}$ for all $p \in [1, 2)$, with explicit finite-order lower bound $g_{3,p}(n) \ge \frac{1}{2} n^{1/2 + 1/p}\sqrt{2/3} - \frac{2}{3} n$ whenever $n = 6k$ for a real symmetric Hadamard order $k$.
 \end{theorem}
 
 \begin{theorem}[Monomial-Hadamard Lift]\label{thm:monomial-lift}
 Let $r \ge 3$ and $q = r - 1$. Suppose there exist a $d \times d$ real symmetric Hadamard matrix $S_d$ and a $q \times q$ block-orthogonal matrix $M = (P_{ab})_{a,b=1}^q \in \{0, \pm 1\}^{dq \times dq}$ of $d \times d$ signed permutation matrices satisfying $M^T M = q I_{dq}$. Then there exists an explicit real symmetric $r$-partite $(\pm 1)$-matrix $A \in \mathcal{S}_r(rdq)$ with $A^2 = q^2 d I_{rdq} = (r-1)(dq) I_{rdq}$. In particular:
 \begin{enumerate}
-\item Whenever $q = r - 1$ admits a Butson complex Hadamard matrix $BH(q, 2^t)$ ($t \ge 2$), the faithful negacyclic representation of order $d = 2^{t-1}$ yields $A \in \mathcal{S}_r(2^{t-1} r(r-1))$ with $A^2 = 2^{t-1}(r-1)^2 I$.
+\item Whenever $q = r - 1$ admits a Butson complex Hadamard matrix $BH(q, 2^t)$ ($t \ge 2$, cf.~\cite{Butson1962}), the faithful negacyclic representation of order $d = 2^{t-1}$ yields $A \in \mathcal{S}_r(2^{t-1} r(r-1))$ with $A^2 = 2^{t-1}(r-1)^2 I$.
 \item Unconditionally, whenever $q = r - 1$ is the order of a real symmetric conference matrix $C_q$ (for instance, $q = p^a + 1$ for any odd prime power $p^a \equiv 1 \pmod 4$), the matrix $U = C_q + i I_q$ is a $BH(q, 4)$ matrix, yielding $A \in \mathcal{S}_r(2r(r-1))$ with $A^2 = 2(r-1)^2 I$ for $r \in \{3, 7, 11, 15, 19, 27, 31, \dots\}$.
 \end{enumerate}
 \end{theorem}
 
 \begin{theorem}[Anticommuting-Diagonal Doubling and Non-Conference Orders $r \equiv 2 \pmod 4$]\label{thm:golden-doubling}
-Call a pair $(A_1, D_1)$ of real symmetric $r m_1 \times r m_1$ matrices \emph{anticommuting-diagonal} (or \emph{Golden}) if $A_1 \in \mathcal{S}_r(r m_1)$ satisfies $A_1^2 = (r - 1) m_1 I_{r m_1}$, $D_1 = \diag(K_1, \dots, K_r)$ with each $K_i$ an $m_1 \times m_1$ real symmetric Hadamard matrix, and $A_1 D_1 = -D_1 A_1$.
+Call a pair $(A_1, D_1)$ of real symmetric $r m_1 \times r m_1$ matrices \emph{anticommuting-diagonal} (or \emph{Golden}) if $A_1 \in \mathcal{S}_r(r m_1)$ satisfies $A_1^2 = (r - 1) m_1 I_{r m_1}$, $D_1 = \diag(K_1, \dots, K_r)$ is block-diagonal with respect to the same $r$-partite partition of $[r m_1]$ with each $K_i$ an $m_1 \times m_1$ real symmetric Hadamard matrix, and $A_1 D_1 = -D_1 A_1$.
 \begin{enumerate}
 \item \emph{(Doubling via an $8 \times 8$ commuting gadget.)} Using an explicit $8 \times 8$ real symmetric bipartite $(\pm 1)$-matrix $A_2$ ($A_2^2 = 4 I_8$) and an explicit $8 \times 8$ real symmetric Hadamard matrix $H_8$ ($H_8^2 = 8 I_8$) satisfying $H_8 A_2 = A_2 H_8$, every anticommuting-diagonal $r$-partite pair $(A_1, D_1)$ of order $rm_1$ produces an exact $2r$-partite matrix $\widetilde{A} \in \mathcal{S}_{2r}(8rm_1)$ with $\widetilde{A}^2 = (2r-1)(4m_1) I_{8rm_1}$.
 \item \emph{(Infinite family $r \equiv 4 \pmod 8$.)} For every real symmetric conference matrix $C_s$ of order $s$, the pair $(C_s \otimes H_2, I_s \otimes B_2)$ is anticommuting-diagonal, yielding exact equality matrices in $\mathcal{S}_{2s}(16s)$ for every $r = 2s \in \{4, 12, 20, 28, 36, 52, 60, \dots\}$ (explicitly $P_{32} \in \mathcal{S}_4(32)$ with $P_{32}^2 = 24 I_{32}$ and $P_{96} \in \mathcal{S}_{12}(96)$ with $P_{96}^2 = 88 I_{96}$).
-\item \emph{(Pauli disjoint-support Golden family and Belevitch-impossible orders $r \equiv 2 \pmod 4$.)} For every integer $t \ge 1$, setting $h = 2^t$ and $r_0 = h + 1$, there is an explicit anticommuting-diagonal $r_0$-partite pair $(A, D)$ of order $r_0 h^2 = (2^t + 1) 4^t$. Doubling yields exact equality matrices in $\mathcal{S}_r(8(2^t + 1)4^t)$ for every $r = 2^{t+1} + 2$. Whenever $t \equiv 0$ or $4 \pmod 6$ with $t \ge 4$ (for example $r = 34, 130, 2050, 8194$), we have $3 \parallel (r - 1)$, so no real symmetric conference matrix of order $r$ exists by Belevitch's theorem, yet $s_r = \sqrt{1 - 1/r}$ and $\lim_{n\to\infty} g_{r,p}(n) n^{-(1/2 + 1/p)} = \frac{1}{2}\sqrt{1 - 1/r}$ for all $p \in [1, 2)$.
+\item \emph{(Pauli disjoint-support Golden family and Belevitch-impossible orders $r \equiv 2 \pmod 4$.)} For every integer $t \ge 1$, setting $h = 2^t$ and $r_0 = h + 1$, there is an explicit anticommuting-diagonal $r_0$-partite pair $(A, D)$ of order $r_0 h^2 = (2^t + 1) 4^t$. Doubling yields exact equality matrices in $\mathcal{S}_r(8(2^t + 1)4^t)$ for every $r = 2^{t+1} + 2$. Whenever $t \equiv 0$ or $4 \pmod 6$ with $t \ge 4$ (for example $r = 34, 130, 2050, 8194$), we have $3 \parallel (r - 1)$, and even orders with $t \equiv 2 \pmod 6$ can also fail Belevitch's criterion (for example $t = 8$ gives $r = 514$ with $r - 1 = 513 = 3^3 \cdot 19$); in all such cases no real symmetric conference matrix of order $r$ exists, yet $s_r = \sqrt{1 - 1/r}$.
 \end{enumerate}
 \end{theorem}
+
+Combining Theorems~\ref{thm:real-rank1}, \ref{thm:monomial-lift}, and~\ref{thm:golden-doubling} with Proposition~\ref{prop:asymptotics}(2) immediately yields a unified asymptotic graph corollary covering all four residue classes modulo $4$.
+
+\begin{corollary}[Unified Real Symmetric and $r$-Partite Graph Limits]\label{cor:unified-graphs}
+Suppose $r \ge 2$ belongs to any of the following classes:
+\begin{enumerate}
+\item $r$ is the order of a real symmetric conference matrix (Nikiforov~\cite{Nikiforov2015,Nikiforov2016});
+\item $r = h + 1$ where $h$ is a real Hadamard order (unconditionally including $r = 3$, all $r = 2^t + 1$, and all $r = p^a + 2$ for odd prime powers $p^a \equiv 3 \pmod 4$, giving an infinite family in $r \equiv 1 \pmod 4$);
+\item $r = q + 1$ where $q$ admits a $BH(q, 2^t)$ matrix (unconditionally including all $r = q + 1$ for real symmetric conference orders $q$, giving an infinite family in $r \equiv 3 \pmod 4$);
+\item $r = 2s$ where $s$ is a real symmetric conference order (giving an infinite family in $r \equiv 4 \pmod 8$, including $r = 4, 12, 20, 28, 36, \dots$);
+\item $r = 2^{t+1} + 2$ for any integer $t \ge 1$ (including infinitely many Belevitch-impossible orders $r \equiv 2 \pmod 4$, such as $r = 34, 130, 514, 2050$).
+\end{enumerate}
+Then $\rho_r = s_r = \sqrt{1 - 1/r}$, and for every $p \in [1, 2)$,
+\[
+\lim_{n\to\infty} \frac{s_{r,p}(n)}{n^{1/2 + 1/p}} = \lim_{n\to\infty} \frac{\rho_{r,p}(n)}{n^{1/2 + 1/p}} = \sqrt{1 - \frac{1}{r}},
+\qquad
+\lim_{n\to\infty} \frac{g_{r,p}(n)}{n^{1/2 + 1/p}} = \frac{1}{2}\sqrt{1 - \frac{1}{r}}.
+\]
+\end{corollary}
 
 \begin{theorem}[Finite-Order Obstructions and Minimum Equality Orders]\label{thm:obstructions}
 Call $A \in \mathcal{C}_r(n)$ an \emph{equality matrix} if $\trnorm{A} = n^{3/2}\sqrt{1 - 1/r}$ (equivalently $r \mid n$, every part has size $m = n/r$, every off-diagonal-block entry has modulus $1$, and $A A^* = (r-1)m I_n$).
@@ -132,7 +169,7 @@ Call $A \in \mathcal{C}_r(n)$ an \emph{equality matrix} if $\trnorm{A} = n^{3/2}
 \end{enumerate}
 \end{theorem}
 
-Table~\ref{tab:coverage} summarizes the resulting resolution status across small and representative values of $r$. Over $\mathcal{C}_r$ and $\mathcal{H}_r$, every integer $r \ge 2$ is solved. Over $\mathcal{R}_r$, every integer $2 \le r \le 21$ is solved (using skew-symmetric conference matrices of orders $r \equiv 0 \pmod 4$ via Paley's construction and skew-conference doubling $C_{2n} = \begin{psmallmatrix} C_n & I_n + C_n \\ -I_n + C_n & -C_n \end{psmallmatrix}$). Over $\mathcal{S}_r$ and simple $r$-partite graphs, all four residue classes modulo $4$ contain infinite resolved families, and $18$ of the $20$ integers $2 \le r \le 21$ are resolved; the smallest unresolved order for $s_r$ is $r = 8$.
+Table~\ref{tab:coverage} summarizes the resolution status across $2 \le r \le 21$ and at $r = 34$. Over $\mathcal{C}_r$ and $\mathcal{H}_r$, every integer $r \ge 2$ is solved at order $r(r-1)$ by Theorem~\ref{thm:complex-all-r}. Over $\mathcal{R}_r$, every integer $2 \le r \le 21$ is solved (for $r \equiv 0 \pmod 4$, via Nikiforov's conference construction~\cite[Theorems~2.18, 4.41]{Nikiforov2016} applied to skew-symmetric conference matrices $C_4, C_8, C_{12}, C_{16}, C_{20}$ obtained from Paley's construction and skew-conference doubling $C_{2n} = \begin{psmallmatrix} C_n & I_n + C_n \\ -I_n + C_n & -C_n \end{psmallmatrix}$). Over $\mathcal{S}_r$ and simple $r$-partite graphs, $18$ of the $20$ integers $2 \le r \le 21$ are resolved; the smallest unresolved order for $s_r$ is $r = 8$.
 
 \begin{table}[t]
 \centering
@@ -141,53 +178,54 @@ Table~\ref{tab:coverage} summarizes the resulting resolution status across small
 \toprule
 $r$ & Mod $4$ & Class $\mathcal{S}_r$ / simple graphs ($n_0$) & Class $\mathcal{R}_r$ ($n_0$) & Sym.\ conf.\ order? \\
 \midrule
-$2$  & $2$ & $C_2$ ($2$) & $C_2$ ($2$) & Yes \\
+$2$  & $2$ & $C_2$ ($2$, Nikiforov) & $C_2$ ($2$) & Yes \\
 $3$  & $3$ & Thm.~\ref{thm:real-rank1}, $A_6$ ($6$, optimal) & $A_6$ ($6$, optimal) & No \\
-$4$  & $0$ & Thm.~\ref{thm:golden-doubling}, $P_{32}$ ($32$) & Skew $C_4$ ($4$) & No \\
+$4$  & $0$ & Thm.~\ref{thm:golden-doubling}, $P_{32}$ ($32$) & Skew $C_4$ ($4$, Nikiforov) & No \\
 $5$  & $1$ & Thm.~\ref{thm:real-rank1}, $H_4$ ($20$) & $H_4$ ($20$) & No \\
-$6$  & $2$ & Paley $C_6$ ($6$) & $C_6$ ($6$) & Yes \\
+$6$  & $2$ & Paley $C_6$ ($6$, Nikiforov) & $C_6$ ($6$) & Yes \\
 $7$  & $3$ & Thm.~\ref{thm:monomial-lift}, $A_{84}$ ($84$) & $A_{84}$ ($84$) & No \\
-$8$  & $0$ & Open & Skew $C_8$ ($8$) & No \\
+$8$  & $0$ & Open & Skew $C_8$ ($8$, Nikiforov) & No \\
 $9$  & $1$ & Thm.~\ref{thm:real-rank1}, $H_8$ ($72$) & $H_8$ ($72$) & No \\
-$10$ & $2$ & Paley $C_{10}$ ($10$) & $C_{10}$ ($10$) & Yes \\
+$10$ & $2$ & Paley $C_{10}$ ($10$, Nikiforov) & $C_{10}$ ($10$) & Yes \\
 $11$ & $3$ & Thm.~\ref{thm:monomial-lift}, $A_{220}$ ($220$) & $A_{220}$ ($220$) & No \\
-$12$ & $0$ & Thm.~\ref{thm:golden-doubling}, $P_{96}$ ($96$) & Skew $C_{12}$ ($12$) & No \\
+$12$ & $0$ & Thm.~\ref{thm:golden-doubling}, $P_{96}$ ($96$) & Skew $C_{12}$ ($12$, Nikiforov) & No \\
 $13$ & $1$ & Thm.~\ref{thm:real-rank1}, $H_{12}$ ($156$) & $H_{12}$ ($156$) & No \\
-$14$ & $2$ & Paley $C_{14}$ ($14$) & $C_{14}$ ($14$) & Yes \\
+$14$ & $2$ & Paley $C_{14}$ ($14$, Nikiforov) & $C_{14}$ ($14$) & Yes \\
 $15$ & $3$ & Thm.~\ref{thm:monomial-lift}, $C_{14}+iI_{14}$ ($420$) & $C_{14}+iI_{14}$ ($420$) & No \\
-$16$ & $0$ & Open & Skew $C_{16}$ ($16$) & No \\
+$16$ & $0$ & Open & Skew $C_{16}$ ($16$, Nikiforov) & No \\
 $17$ & $1$ & Thm.~\ref{thm:real-rank1}, $H_{16}$ ($272$) & $H_{16}$ ($272$) & No \\
-$18$ & $2$ & Paley $C_{18}$ ($18$) & $C_{18}$ ($18$) & Yes \\
+$18$ & $2$ & Paley $C_{18}$ ($18$, Nikiforov) & $C_{18}$ ($18$) & Yes \\
 $19$ & $3$ & Thm.~\ref{thm:monomial-lift}, $C_{18}+iI_{18}$ ($684$) & $C_{18}+iI_{18}$ ($684$) & No \\
-$20$ & $0$ & Thm.~\ref{thm:golden-doubling}, $P_{160}$ ($160$) & Skew $C_{20}$ ($20$) & No \\
+$20$ & $0$ & Thm.~\ref{thm:golden-doubling}, $P_{160}$ ($160$) & Skew $C_{20}$ ($20$, Nikiforov) & No \\
 $21$ & $1$ & Thm.~\ref{thm:real-rank1}, $H_{20}$ ($420$) & $H_{20}$ ($420$) & No \\
 $34$ & $2$ & Thm.~\ref{thm:golden-doubling}(3), $t=4$ ($34816$) & Thm.~\ref{thm:golden-doubling}(3) & Impossible \\
 \bottomrule
 \end{tabular}
-\caption{Exact equality orders $n_0$ achieving $A^*A = (1 - 1/r)n_0 I_{n_0}$ across $2 \le r \le 21$ and at $r = 34$. Over $\mathcal{C}_r$ and $\mathcal{H}_r$, every integer $r \ge 2$ is solved at order $n_0 = r(r-1)$ by Theorem~\ref{thm:complex-all-r}.}
+\caption{Exact equality orders $n_0$ achieving $A A^* = (1 - 1/r)n_0 I_{n_0}$ across $2 \le r \le 21$ and at $r = 34$. Over $\mathcal{C}_r$ and $\mathcal{H}_r$, every integer $r \ge 2$ is solved at order $n_0 = r(r-1)$ by Theorem~\ref{thm:complex-all-r}.}
 \label{tab:coverage}
 \end{table}
 
 \section{Asymptotic Reduction for Matrices and Simple Graphs}
 
-We first record the clean passage from a single finite equality matrix $A_0$ of order $n_0$ to exact all-$n$ asymptotic limits for all Schatten $p$-norms ($p \in [1, 2]$ for matrices, $p \in [1, 2)$ for simple graphs). Unlike~\cite[Theorem~12]{Nikiforov2015}, which invoked short-interval prime gap bounds, the classical Prime Number Theorem in Arithmetic Progressions suffices unconditionally.
+We record the passage from a single finite equality matrix $A_0$ of order $n_0$ to exact all-$n$ asymptotic limits for Schatten $p$-norms ($p \in [1, 2]$ for matrices, $p \in [1, 2)$ for simple graphs). Whereas~\cite[Theorem~12]{Nikiforov2015} used short-interval prime gap estimates, the classical Prime Number Theorem in Arithmetic Progressions~\cite{Davenport2000} already suffices for the asymptotic limit.
 
 \begin{proposition}[From Finite Equality Matrix to All-$n$ Limits]\label{prop:asymptotics}
-Let $r \ge 2$ and suppose $A_0 \in \mathcal{H}_r(n_0)$ satisfies $A_0^2 = (1 - 1/r) n_0 I_{n_0}$ (with $r \mid n_0$ and equal parts of size $m_0 = n_0/r$).
+Let $r \ge 2$ and let $A_0 \in \mathcal{C}_r(n_0)$ be an equality matrix ($A_0 A_0^* = (1 - 1/r) n_0 I_{n_0}$, with $r \mid n_0$ and equal parts of size $m_0 = n_0/r$).
 \begin{enumerate}
 \item For every $p \in [1, 2]$ and every $n \ge n_0$,
 \[
 c_{r,p}(n) \ge (n - n_0)^{1/2 + 1/p} \sqrt{1 - \frac{1}{r}},
 \qquad
-\lim_{n\to\infty} \frac{c_{r,p}(n)}{n^{1/2 + 1/p}} = \lim_{n\to\infty} \frac{h_{r,p}(n)}{n^{1/2 + 1/p}} = \sqrt{1 - \frac{1}{r}}.
+\lim_{n\to\infty} \frac{c_{r,p}(n)}{n^{1/2 + 1/p}} = \sqrt{1 - \frac{1}{r}}.
 \]
-\item If in addition $A_0 \in \mathcal{S}_r(n_0)$ is real symmetric with off-diagonal-block entries in $\{-1, +1\}$, then for every real symmetric Hadamard order $k$ and $n = k n_0$, there is an $r$-partite simple graph $G$ of order $n$ satisfying
+If $A_0 \in \mathcal{H}_r(n_0)$ (respectively $A_0 \in \mathcal{R}_r(n_0)$), then $\lim_{n\to\infty} h_{r,p}(n) n^{-(1/2 + 1/p)} = \sqrt{1 - 1/r}$ (respectively $\lim_{n\to\infty} \rho_{r,p}(n) n^{-(1/2 + 1/p)} = \sqrt{1 - 1/r}$) for every $p \in [1, 2]$.
+\item If $A_0 \in \mathcal{S}_r(n_0)$ (whose off-diagonal-block entries automatically lie in $\{-1, +1\}$), then for every real symmetric Hadamard order $k$ and $n = k n_0$, there is an $r$-partite simple graph $G$ of order $n$ satisfying
 \begin{equation}\label{eq:graph-lower}
 \spnorm{G}{p} \ge \frac{1}{2} n^{1/2 + 1/p} \sqrt{1 - \frac{1}{r}} - \left(1 - \frac{1}{r}\right) n \qquad \text{for all } p \in [1, 2).
 \end{equation}
 Moreover, for all $p \in [1, 2)$,
 \[
-\lim_{n\to\infty} \frac{s_{r,p}(n)}{n^{1/2 + 1/p}} = \lim_{n\to\infty} \frac{r_{r,p}(n)}{n^{1/2 + 1/p}} = \sqrt{1 - \frac{1}{r}},
+\lim_{n\to\infty} \frac{s_{r,p}(n)}{n^{1/2 + 1/p}} = \lim_{n\to\infty} \frac{\rho_{r,p}(n)}{n^{1/2 + 1/p}} = \sqrt{1 - \frac{1}{r}},
 \qquad
 \lim_{n\to\infty} \frac{g_{r,p}(n)}{n^{1/2 + 1/p}} = \frac{1}{2}\sqrt{1 - \frac{1}{r}}.
 \]
@@ -195,11 +233,11 @@ Moreover, for all $p \in [1, 2)$,
 \end{proposition}
 
 \begin{proof}
-Since $A_0^2 = (1 - 1/r) n_0 I_{n_0}$, every singular value of $A_0$ equals $\sqrt{(1 - 1/r) n_0}$, so $\spnorm{A_0}{p} = n_0^{1/2 + 1/p} \sqrt{1 - 1/r}$. For any complex Hadamard matrix $F_k$ of order $k \ge 1$ (for instance, the discrete Fourier matrix $(e^{2\pi i ab/k})_{a,b=0}^{k-1}$), $B := A_0 \otimes F_k$ is $r$-partite with $r$ zero diagonal blocks of size $k m_0$, satisfies $\maxnorm{B} = 1$, and has $B B^* = (1 - 1/r)(k n_0) I_{k n_0}$. Taking $k = \lfloor n / n_0 \rfloor$ and padding $B$ with $n - k n_0 < n_0$ zero rows and columns (absorbing the padded indices into the $r$-th part $N_r$) produces a matrix in $\mathcal{C}_r(n)$ whose Schatten $p$-norm equals $(k n_0)^{1/2 + 1/p} \sqrt{1 - 1/r} \ge (n - n_0)^{1/2 + 1/p} \sqrt{1 - 1/r}$. Together with~\eqref{eq:upper-matrix}, this proves the claim for $c_{r,p}(n)$.
+Since $A_0 A_0^* = (1 - 1/r) n_0 I_{n_0}$, every singular value of $A_0$ equals $\sqrt{(1 - 1/r) n_0}$, so $\spnorm{A_0}{p} = n_0^{1/2 + 1/p} \sqrt{1 - 1/r}$. For any complex Hadamard matrix $F_k$ of order $k \ge 1$ (for instance, the discrete Fourier matrix $(e^{2\pi i ab/k})_{a,b=0}^{k-1}$), $B := A_0 \otimes F_k$ is $r$-partite with $r$ zero diagonal blocks of size $k m_0$, satisfies $\maxnorm{B} = 1$, and has $B B^* = (1 - 1/r)(k n_0) I_{k n_0}$. Taking $k = \lfloor n / n_0 \rfloor$ and padding $B$ with $n - k n_0 < n_0$ zero rows and columns (absorbing the padded indices into the $r$-th part $N_r$) produces a matrix in $\mathcal{C}_r(n)$ whose Schatten $p$-norm equals $(k n_0)^{1/2 + 1/p} \sqrt{1 - 1/r} \ge (n - n_0)^{1/2 + 1/p} \sqrt{1 - 1/r}$. Together with~\eqref{eq:upper-matrix}, this proves the claim for $c_{r,p}(n)$.
 
-For Hermitian (and real symmetric) matrices, we tensor with a \emph{real symmetric} Hadamard matrix $H_k$ so that Hermiticity (and real symmetry) is preserved. By Paley's construction~\cite{Paley1933,Nikiforov2016}, for every prime $q \equiv 1 \pmod 4$, there exists a real symmetric Hadamard matrix $H_k$ of order $k = 2(q + 1)$. Let $\varepsilon \in (0, 1/2)$. By the Prime Number Theorem in Arithmetic Progressions, $\pi(x; 4, 1) \sim \frac{x}{2 \ln x}$ as $x \to \infty$, so for all sufficiently large $x$ the interval $[(1 - \varepsilon)x, x]$ contains a prime $q \equiv 1 \pmod 4$. Setting $x = \frac{n}{2 n_0} - 1$ for sufficiently large $n$ yields a prime $q \equiv 1 \pmod 4$ such that $t := 2(q + 1) n_0$ satisfies $(1 - 2\varepsilon) n \le t \le n$. Tensoring $A_0 \otimes H_{2(q+1)}$ and padding with $n - t$ zero rows and columns into $N_r$ gives a matrix in $\mathcal{H}_r(n)$ (and in $\mathcal{S}_r(n)$ when $A_0 \in \mathcal{S}_r(n_0)$) of Schatten $p$-norm $t^{1/2 + 1/p} \sqrt{1 - 1/r} \ge (1 - 2\varepsilon)^{1/2 + 1/p} n^{1/2 + 1/p} \sqrt{1 - 1/r}$. Since $\varepsilon > 0$ is arbitrary,~\eqref{eq:upper-matrix} gives the stated limits for $h_{r,p}, r_{r,p}, s_{r,p}$.
+For Hermitian, real, and real symmetric matrices, we tensor with a \emph{real symmetric} Hadamard matrix $H_k$ so that Hermiticity, reality, and real symmetry are all preserved (note that if $A_0 \in \mathcal{R}_r(n_0)$ satisfies $A_0 A_0^T = (1 - 1/r) n_0 I_{n_0}$, then $(A_0 \otimes H_k)(A_0 \otimes H_k)^T = (1 - 1/r)(k n_0) I_{k n_0}$). By Paley's construction~\cite{Paley1933,Nikiforov2016}, for every prime $q \equiv 1 \pmod 4$, there exists a real symmetric Hadamard matrix $H_k$ of order $k = 2(q + 1)$. Let $\varepsilon \in (0, 1/2)$. By the Prime Number Theorem in Arithmetic Progressions~\cite{Davenport2000}, $\pi(x; 4, 1) \sim \frac{x}{2 \ln x}$ as $x \to \infty$, so for all sufficiently large $x$ the interval $[(1 - \varepsilon)x, x]$ contains a prime $q \equiv 1 \pmod 4$. Setting $x = \frac{n}{2 n_0} - 1$ for sufficiently large $n$ yields a prime $q \equiv 1 \pmod 4$ such that $t := 2(q + 1) n_0$ satisfies $(1 - 2\varepsilon) n \le t \le n$. Tensoring $A_0 \otimes H_{2(q+1)}$ and padding with $n - t$ zero rows and columns into $N_r$ gives a matrix in the corresponding class ($\mathcal{H}_r(n)$, $\mathcal{R}_r(n)$, or $\mathcal{S}_r(n)$) of Schatten $p$-norm $t^{1/2 + 1/p} \sqrt{1 - 1/r} \ge (1 - 2\varepsilon)^{1/2 + 1/p} n^{1/2 + 1/p} \sqrt{1 - 1/r}$. Since $\varepsilon > 0$ is arbitrary,~\eqref{eq:upper-matrix} gives the stated limits for $h_{r,p}, \rho_{r,p}, s_{r,p}$.
 
-Now assume $A_0 \in \mathcal{S}_r(n_0)$ has off-diagonal-block entries in $\{-1, +1\}$, and let $H_k$ be any real symmetric Hadamard matrix of order $k$. With the natural block ordering of $A_0 \otimes H_k$ (indexing by $(i, u, a)$ with $i \in [r]$, $u \in [m_0]$, $a \in [k]$), the matrix $B := A_0 \otimes H_k$ has $r$ zero diagonal blocks of size $k m_0$ and $\{-1, +1\}$ entries outside them. Let $K_r := J_r - I_r$ and define
+Now assume $A_0 \in \mathcal{S}_r(n_0)$ is an equality matrix. Every off-diagonal-block entry of $A_0$ has modulus $1$ (by equality in the Frobenius bound $\|A_0\|_F^2 \le (1 - 1/r) n_0^2$) and is real, hence lies in $\{-1, +1\}$. Let $H_k$ be any real symmetric Hadamard matrix of order $k$. With the natural block ordering of $A_0 \otimes H_k$ (indexing by $(i, u, a)$ with $i \in [r]$, $u \in [m_0]$, $a \in [k]$), the matrix $B := A_0 \otimes H_k$ has $r$ zero diagonal blocks of size $k m_0$ and $\{-1, +1\}$ entries outside them. Let $K_r := J_r - I_r$ and define
 \[
 M(G) := \frac{1}{2}\bigl(B + K_r \otimes J_{k m_0}\bigr).
 \]
@@ -240,7 +278,7 @@ For every integer $r \ge 2$, set $q = r - 1$ and $\zeta_q = e^{2\pi i / q}$. The
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:real-rank1}]
-When $h = r - 1$ is the order of a real Hadamard matrix $H_h$, applying Lemma~\ref{lem:rank1-principle} to $U = H_h$ yields $A \in \mathcal{S}_r(r(r-1))$ with $A^2 = (r-1)^2 I_{r(r-1)}$ and off-diagonal-block entries in $\{-1, +1\}$. Proposition~\ref{prop:asymptotics}(2) then yields $r_r = s_r = \sqrt{1 - 1/r}$ and $\lim_{n\to\infty} g_{r,p}(n) n^{-(1/2 + 1/p)} = \frac{1}{2}\sqrt{1 - 1/r}$ for all $p \in [1, 2)$.
+When $h = r - 1$ is the order of a real Hadamard matrix $H_h$, applying Lemma~\ref{lem:rank1-principle} to $U = H_h$ yields $A \in \mathcal{S}_r(r(r-1))$ with $A^2 = (r-1)^2 I_{r(r-1)}$ and off-diagonal-block entries in $\{-1, +1\}$. Proposition~\ref{prop:asymptotics}(2) then yields $\rho_r = s_r = \sqrt{1 - 1/r}$ and $\lim_{n\to\infty} g_{r,p}(n) n^{-(1/2 + 1/p)} = \frac{1}{2}\sqrt{1 - 1/r}$ for all $p \in [1, 2)$.
 
 For $r = 3$ ($h = 2$), taking $u_1 = (1, 1)^T$, $u_2 = (1, -1)^T$ (columns of $H_2$) and the order-preserving bijections $\pi_1(2) = 1, \pi_1(3) = 2$; $\pi_2(1) = 1, \pi_2(3) = 2$; $\pi_3(1) = 1, \pi_3(2) = 2$ produces the explicit $6 \times 6$ real symmetric tripartite matrix
 \begin{equation}\label{eq:A6}
@@ -258,7 +296,7 @@ which satisfies $A_6^T = A_6$, $A_6^2 = 4 I_6$, and $\trnorm{A_6} = 12 = 6^{3/2}
 
 \section{The Monomial-Hadamard Lift Theorem}
 
-Lemma~\ref{lem:rank1-principle} requires a real Hadamard matrix of order $r - 1$, which restricts $r$ to $\{2, 3\} \cup \{4k + 1 : k \ge 1\}$. To solve orders $r \equiv 3 \pmod 4$ (where $q = r - 1 \equiv 2 \pmod 4$ admits no real Hadamard matrix), we lift the rank-$1$ mechanism to rank-$d$ blocks using signed permutation matrices paired with a $d \times d$ real symmetric Hadamard matrix.
+Over $\R$, Lemma~\ref{lem:rank1-principle} requires a real Hadamard matrix of order $r - 1$, which restricts $r$ to a subset of $\{2, 3\} \cup \{4k + 1 : k \ge 1\}$ (sufficiency for every $4k + 1$ being the Hadamard conjecture, while Sylvester and Paley Hadamard matrices unconditionally furnish an infinite family in $r \equiv 1 \pmod 4$). To resolve orders $r \equiv 3 \pmod 4$ with $r > 3$ (where $q = r - 1 \equiv 2 \pmod 4$ with $q > 2$ admits no real Hadamard matrix), we lift the rank-$1$ mechanism to rank-$d$ blocks using signed permutation matrices paired with a $d \times d$ real symmetric Hadamard matrix.
 
 \begin{proof}[Proof of Theorem~\ref{thm:monomial-lift}]
 Write the $dq \times dq$ orthogonal matrix $M = [M_1, \dots, M_q]$ into $q$ vertical strips $M_a \in \{0, \pm 1\}^{dq \times d}$ ($a \in [q]$). Because each $d \times d$ block $P_{ab}$ of $M$ is a signed permutation matrix, every row of $M_a$ has exactly one nonzero entry, equal to $\pm 1$. Moreover, $M^T M = q I_{dq}$ is equivalent to $M_a^T M_b = q \delta_{ab} I_d$ for all $a, b \in [q]$ and $M M^T = \sum_{a=1}^q M_a M_a^T = q I_{dq}$.
@@ -296,12 +334,12 @@ so $U$ is a $BH(q, 4)$ matrix. At $t = 2$ ($d = 2$, $S_2 = H_2$, $P_2 = \begin{p
 \end{proof}
 
 \begin{remark}
-Lemma~\ref{lem:rank1-principle} and Theorem~\ref{thm:monomial-lift} cannot directly produce even $r$ (odd $q = r - 1$): if $M = (P_{ab})_{a,b=1}^q$ is a block-orthogonal matrix of $d \times d$ signed permutation matrices, then in the off-diagonal orthogonality equation $\sum_{c=1}^q P_{c1}^T P_{c2} = 0$, the sum of all entries in any fixed row adds $q$ nonzero signs from $\{-1, +1\}$, which is congruent to $q \pmod 2$ and can vanish only when $q$ is even. Solving even $r$ (such as $r = 4, 12, 20, 34$) therefore requires a genuinely different mechanism.
+Over $\R$, the signed-permutation block construction of Theorem~\ref{thm:monomial-lift} (and the real case of Lemma~\ref{lem:rank1-principle}) cannot produce even $r \ge 4$, i.e.\ odd $q = r - 1 \ge 3$ (whereas $q = 1, r = 2$ trivially works, and over $\C$ Lemma~\ref{lem:rank1-principle} with $F_q$ handles every odd $q$). Indeed, for any $q \ge 2$ and any $q \times q$ block-orthogonal matrix $M = (P_{ab})$ of $d \times d$ signed permutation matrices, the off-diagonal orthogonality equation $\sum_{c=1}^q P_{c1}^T P_{c2} = 0$ sums $q$ signed permutation matrices; summing across any single row adds $q$ nonzero signs from $\{-1, +1\}$, which is congruent to $q \pmod 2$ and can vanish only when $q$ is even. Solving even $r \ge 4$ over $\mathcal{S}_r$ therefore requires a genuinely different mechanism.
 \end{remark}
 
 \section{Golden Doubling and Pauli Disjoint-Support Lifting}
 
-We now prove Theorem~\ref{thm:golden-doubling}, solving infinite families in both even residue classes $r \equiv 4 \pmod 8$ and non-conference $r \equiv 2 \pmod 4$.
+We now prove Theorem~\ref{thm:golden-doubling}, resolving infinite families in both even residue classes $r \equiv 4 \pmod 8$ and non-conference $r \equiv 2 \pmod 4$.
 
 \begin{lemma}[Explicit $8 \times 8$ Commuting Hadamard-Bipartite Gadget]\label{lem:gadget8}
 Let $H_4 = H_2 \otimes H_2$, $A_2 = \begin{pmatrix} 0 & H_4 \\ H_4 & 0 \end{pmatrix}$, and
@@ -321,11 +359,15 @@ Then $A_2 \in \mathcal{S}_2(8)$ satisfies $A_2^2 = 4 I_8$, $H_8$ is a real symme
 \end{lemma}
 
 \begin{proof}
-Direct integer matrix multiplication verifies $H_8^T = H_8$, $H_8^2 = 8 I_8$, and $H_8 A_2 = A_2 H_8$. In block form $H_8 = \begin{psmallmatrix} U & V \\ V^T & W \end{psmallmatrix}$, the commutation identity $H_8 A_2 = A_2 H_8$ is equivalent to $W = \frac{1}{4} H_4 U H_4$ and $(V H_4)^T = V H_4$, both of which hold identically; all identities are kernel-checked in our companion Lean~4 formalization.
+Direct integer matrix multiplication verifies $H_8^T = H_8$, $H_8^2 = 8 I_8$, and $H_8 A_2 = A_2 H_8$. Structurally, partitioning $H_8 = \begin{psmallmatrix} U & V \\ V^T & W \end{psmallmatrix}$ into $4 \times 4$ blocks (with $U^T = U$ and $W^T = W$), the commutation condition $H_8 A_2 = A_2 H_8$ is equivalent to the pair of linear constraints
+\[
+W = \frac{1}{4} H_4 U H_4, \qquad (V H_4)^T = V H_4,
+\]
+while $H_8^2 = 8 I_8$ requires $U^2 + V V^T = 8 I_4$ and $U V + V W = 0$. Crucially, the blocks $U, V, W$ cannot themselves be $4 \times 4$ Hadamard matrices (an exhaustive check confirms zero solutions with $U, V, W$ Hadamard); instead, $U$ has rank-$2$-like squared Gram matrix $U^2$ whose off-diagonal entries cancel precisely against $V V^T$, with $U H_4 = H_4 W$ and symmetric $V H_4$. All entries and identities are kernel-checked in our companion Lean~4 formalization.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:golden-doubling}]
-\emph{Part~(1).} Let $(A_1, D_1)$ be an anticommuting-diagonal $r$-partite pair of order $n_1 = r m_1$, so $A_1^T = A_1$, $D_1^T = D_1$, $A_1^2 = (r-1) m_1 I_{n_1}$, $D_1 = \diag(K_1, \dots, K_r)$ with $K_i^2 = m_1 I_{m_1}$ ($D_1^2 = m_1 I_{n_1}$), and $A_1 D_1 + D_1 A_1 = 0$. With $(A_2, H_8)$ from Lemma~\ref{lem:gadget8}, define the $8 r m_1 \times 8 r m_1$ matrix
+\emph{Part~(1).} Let $(A_1, D_1)$ be an anticommuting-diagonal $r$-partite pair of order $n_1 = r m_1$, so $A_1^T = A_1$, $D_1^T = D_1$, $A_1^2 = (r-1) m_1 I_{n_1}$, $D_1 = \diag(K_1, \dots, K_r)$ (aligned with the $r$-partite partition of $A_1$) with $K_i^2 = m_1 I_{m_1}$ ($D_1^2 = m_1 I_{n_1}$), and $A_1 D_1 + D_1 A_1 = 0$. With $(A_2, H_8)$ from Lemma~\ref{lem:gadget8}, define the $8 r m_1 \times 8 r m_1$ matrix
 \begin{equation}\label{eq:golden-double}
 A_{\mathrm{raw}} := A_1 \otimes H_8 + D_1 \otimes A_2.
 \end{equation}
@@ -344,7 +386,7 @@ Index the rows and columns of $A_{\mathrm{raw}}$ by quadruples $(p_1, u_1, p_2, 
 \end{itemize}
 Permuting indices by $(p_1, u_1, p_2, u_2) \mapsto (p_1, p_2, u_1, u_2)$ therefore produces $\widetilde{A} \in \mathcal{S}_{2r}(8 r m_1)$ satisfying $\widetilde{A}^2 = (2r - 1)(4 m_1) I_{8 r m_1}$.
 
-\emph{Part~(2).} Let $H_2 = \begin{psmallmatrix} 1 & 1 \\ 1 & -1 \end{psmallmatrix}$ and $B_2 = \begin{psmallmatrix} 1 & -1 \\ -1 & -1 \end{psmallmatrix}$. Both are real symmetric Hadamard matrices of order $2$ and satisfy $H_2 B_2 = \begin{psmallmatrix} 0 & -2 \\ 2 & 0 \end{psmallmatrix} = -B_2 H_2$. For any real symmetric conference matrix $C_s$ of order $s$ ($C_s^2 = (s-1)I_s$), set $A_1 := C_s \otimes H_2$ and $D_1 := I_s \otimes B_2$ (part size $m_1 = 2$, order $2s$). Then $A_1^2 = 2(s-1) I_{2s}$, $D_1^2 = 2 I_{2s}$, and
+\emph{Part~(2).} Let $H_2 = \begin{psmallmatrix} 1 & 1 \\ 1 & -1 \end{psmallmatrix}$ and $B_2 = \begin{psmallmatrix} 1 & -1 \\ -1 & -1 \end{psmallmatrix}$. Both are real symmetric Hadamard matrices of order $2$ and satisfy $H_2 B_2 = \begin{psmallmatrix} 0 & -2 \\ 2 & 0 \end{psmallmatrix} = -B_2 H_2$. For any real symmetric conference matrix $C_s$ of order $s$ ($C_s^2 = (s-1)I_s$), set $A_1 := C_s \otimes H_2$ and $D_1 := I_s \otimes B_2$ (part size $m_1 = 2$, order $2s$, with the $s$ diagonal blocks of $D_1$ aligned to the $s$ parts of $A_1$). Then $A_1^2 = 2(s-1) I_{2s}$, $D_1^2 = 2 I_{2s}$, and
 \[
 A_1 D_1 = C_s \otimes (H_2 B_2) = - C_s \otimes (B_2 H_2) = -D_1 A_1.
 \]
@@ -393,7 +435,7 @@ K_i B_{ij}
 \end{itemize}
 Thus $(A, D)$ is an anticommuting-diagonal $r_0$-partite pair of order $(2^t + 1) 4^t$. Applying part~(1) yields an equality matrix in $\mathcal{S}_r(8(2^t + 1)4^t)$ for $r = 2 r_0 = 2^{t+1} + 2$.
 
-Finally, check the Belevitch obstruction modulo $9$: since $2^6 = 64 \equiv 1 \pmod 9$, for every $k \ge 0$ we have $2^{6k + 1} + 1 \equiv 3 \pmod 9$ and $2^{6k + 5} + 1 \equiv 6 \pmod 9$. Hence for every $t \equiv 0$ or $4 \pmod 6$ ($t \ge 4$), the integer $r - 1 = 2^{t+1} + 1$ is divisible by $3$ but not by $9$, so its $3$-adic valuation is $v_3(r - 1) = 1$ (odd). By Fermat's two-square theorem, $r - 1$ cannot be written as a sum of two squares, and by Belevitch's theorem~\cite{Belevitch1950,vanLintSeidel1966}, no real symmetric conference matrix of order $r = 2^{t+1} + 2$ exists. Combining with Proposition~\ref{prop:asymptotics}(2) completes the proof.
+Finally, check the Belevitch obstruction modulo $9$: since $2^6 = 64 \equiv 1 \pmod 9$, for every $k \ge 0$ we have $2^{6k + 1} + 1 \equiv 3 \pmod 9$ and $2^{6k + 5} + 1 \equiv 6 \pmod 9$. Hence for every $t \equiv 0$ or $4 \pmod 6$ ($t \ge 4$), the integer $r - 1 = 2^{t+1} + 1$ is divisible by $3$ but not by $9$, so its $3$-adic valuation is $v_3(r - 1) = 1$ (odd). Similarly, at $t = 8$ ($t \equiv 2 \pmod 6$), $r = 514$ has $r - 1 = 513 = 3^3 \cdot 19$ with odd valuations at both $3 \equiv 3 \pmod 4$ and $19 \equiv 3 \pmod 4$. By Fermat's two-square theorem, $r - 1$ is not a sum of two squares, and by Belevitch's theorem~\cite{Belevitch1950,vanLintSeidel1966}, no real symmetric conference matrix of order $r = 2^{t+1} + 2$ exists. Combining with Proposition~\ref{prop:asymptotics}(2) completes the proof.
 \end{proof}
 
 \section{Finite-Order Obstructions and Minimum Equality Orders}
@@ -426,7 +468,7 @@ For each $i \in \{1, 2, 3, 4\}$, the off-diagonal entry of $(A^2)_{ii} = \sum_{j
 \[
 \sum_{j \ne i} \rho(B_{ij}) = 0.
 \]
-Since each summand lies in $\{-2, 0, +2\}$, the number of rank-$1$ blocks $B_{ij}$ incident to $i$ is either $0$ or $2$. Let $\Gamma$ be the simple graph on $\{1, 2, 3, 4\}$ whose edges are the pairs $\{i, j\}$ with $\rank(B_{ij}) = 1$. Since every vertex of $\Gamma$ has degree $0$ or $2$ and a $4$-vertex graph cannot have a single isolated vertex alongside a triangle, either $\Gamma = \emptyset$ or $\Gamma \cong C_4$.
+Since each summand lies in $\{-2, 0, +2\}$, the number of rank-$1$ blocks $B_{ij}$ incident to $i$ is either $0$ or $2$. Let $\Gamma$ be the simple graph on $\{1, 2, 3, 4\}$ whose edges are the pairs $\{i, j\}$ with $\rank(B_{ij}) = 1$. Since every vertex of $\Gamma$ has degree $0$ or $2$, the graph $\Gamma$ is isomorphic to one of exactly three $4$-vertex graphs: $\emptyset$, $C_4$, or $K_3 \sqcup K_1$.
 
 \emph{Case~1: $\Gamma = \emptyset$.} All six blocks $B_{ij}$ ($1 \le i < j \le 4$) are $2 \times 2$ Hadamard matrices, so $Q_{ij} := \frac{1}{\sqrt{2}} B_{ij} \in O(2)$ satisfies $Q_{ij}^T Q_{ij} = Q_{ij} Q_{ij}^T = I_2$. The off-diagonal equations $(A^2)_{12} = (A^2)_{13} = (A^2)_{14} = 0$ yield
 \[
@@ -448,23 +490,35 @@ which is impossible because the left-hand side is an integer matrix while $2\sqr
 \[
 B_{12} = u_1 u_2^T, \qquad B_{23} = u_2^\perp u_3^T, \qquad B_{34} = u_3^\perp u_4^T, \qquad B_{41} = u_4^\perp (u_1^\perp)^T
 \]
-(absorbing signs into the vectors). Now examine the $(1, 2)$ block equation $(A^2)_{12} = B_{13} B_{23}^T + B_{14} B_{24}^T = 0$:
+(absorbing signs into $u_1, u_2^\perp, u_3^\perp, u_4^\perp$, each of which appears in only one block). Now examine the $(1, 2)$ block equation $(A^2)_{12} = B_{13} B_{23}^T + B_{14} B_{24}^T = 0$:
 \begin{equation}\label{eq:case2-12}
 \bigl(B_{13} u_3\bigr) (u_2^\perp)^T = - u_1^\perp \bigl(B_{24} u_4^\perp\bigr)^T.
 \end{equation}
 Because $B_{13}$ is a $2 \times 2$ Hadamard matrix and $u_3 \in \{-1, +1\}^2$, one row of $B_{13}$ is $\pm u_3^T$ (inner product $\pm 2$) and the other row is $\pm (u_3^\perp)^T$ (inner product $0$). Hence $B_{13} u_3 \in \{\pm 2 e_1, \pm 2 e_2\}$, and similarly $B_{24} u_4^\perp \in \{\pm 2 e_1, \pm 2 e_2\}$. Consequently, the left-hand side of~\eqref{eq:case2-12} has one zero row and one row of entries $\pm 2$ (no zero column), whereas the right-hand side has one zero column and one column of entries $\pm 2$ (no zero row), a contradiction.
+
+\emph{Case~3: $\Gamma \cong K_3 \sqcup K_1$.} Relabeling parts if necessary, suppose the triangle is $\{1, 2, 3\}$ and the isolated vertex is $4$, so $B_{12}, B_{13}, B_{23}$ have rank $1$ while $B_{14}, B_{24}, B_{34}$ are $2 \times 2$ Hadamard matrices. At each vertex $i \in \{1, 2, 3\}$, the two incident rank-$1$ blocks have orthogonal left column vectors $u_i, u_i^\perp \in \{-1, +1\}^2$. Absorbing the signs of $B_{12}$ and $B_{13}$ into $u_1$ and $u_1^\perp$, we may write
+\[
+B_{12} = u_1 u_2^T, \qquad B_{13} = u_1^\perp u_3^T, \qquad B_{23} = \varepsilon\, u_2^\perp (u_3^\perp)^T
+\]
+for some $\varepsilon \in \{-1, +1\}$. Computing the $(1, 2)$ block of $A^2$ gives
+\[
+0 = (A^2)_{12} = B_{13} B_{23}^T + B_{14} B_{24}^T
+= \varepsilon\, u_1^\perp \bigl(u_3^T u_3^\perp\bigr) (u_2^\perp)^T + B_{14} B_{24}^T
+= B_{14} B_{24}^T,
+\]
+because $u_3^T u_3^\perp = 0$. However, $B_{14}$ and $B_{24}$ are $2 \times 2$ Hadamard matrices, so $\det(B_{14} B_{24}^T) = \pm 4 \ne 0$ (and in particular $B_{14} B_{24}^T \ne 0$), a contradiction.
 
 In contrast, the $4 \times 4$ Paley skew-symmetric conference matrix $C_4$ satisfies $C_4^T C_4 = 3 I_4$ (hence $C_4 \in \mathcal{R}_4(4)$) and $C_4 \otimes H_2 \in \mathcal{R}_4(8)$ satisfies $(C_4 \otimes H_2)^T (C_4 \otimes H_2) = 6 I_8$, while $P_{32} \in \mathcal{S}_4(32)$ achieves symmetric equality by Theorem~\ref{thm:golden-doubling}(2).
 \end{proof}
 
 \section{Computational and Formal Verification}
 
-All constructions, matrix identities, cyclotomic calculations, and obstructions in this paper are independently verified across four layers in our public MIT-licensed companion repository (\url{https://github.com/lluiseriksson/nikiforov-multipartite-trace-norm}):
+All constructions, matrix identities, cyclotomic calculations, and obstructions in this paper are independently checked across four layers in our public MIT-licensed companion repository (\url{https://github.com/lluiseriksson/nikiforov-multipartite-trace-norm}):
 \begin{enumerate}
-\item \emph{Exact zero-float arithmetic (\texttt{verify/verify\_zero\_float.py}):} Pure Python exact integer and cyclotomic polynomial arithmetic ($\Z[x]/(\Phi_{r-1}(x))$), self-audited by AST inspection to contain zero floating-point literals, zero \texttt{float()} calls, and zero floating-point imports. Verifies Theorem~\ref{thm:complex-all-r} exactly in $\Z[\zeta_{r-1}]$ for $r = 2, \dots, 10$; Theorem~\ref{thm:real-rank1} for $r = 3, 5, 9, 13$ (orders $6, 20, 72, 156$) and simple tripartite graphs $G_6, G_{12}$; Theorem~\ref{thm:monomial-lift} for negacyclic representations $d = 2, 4, 8$, full matrices $A_{84}$ ($r = 7$) and $A_{220}$ ($r = 11$), and block-orthogonality for $r = 15, 19$; Theorem~\ref{thm:golden-doubling} for $(A_2, H_8)$, $P_{32}$ ($r = 4$), $P_{96}$ ($r = 12$), $P_{160}$ ($r = 20$), Pauli disjoint-support identities for $t = 1, 2, 3, 4$, full Golden pairs at $t = 1, 2$, and Belevitch mod-$9$ obstructions ($r = 34, 130, 2050, 8194, \dots$); and Theorem~\ref{thm:obstructions} via exhaustive search over normalized $\mathcal{S}_4(8)$ ($0$ solutions) plus $\mathcal{R}_4(4), \mathcal{R}_4(8)$ witnesses.
+\item \emph{Exact zero-float arithmetic (\texttt{verify/verify\_zero\_float.py}):} Pure Python exact integer and cyclotomic polynomial arithmetic ($\Z[x]/(\Phi_{r-1}(x))$), self-audited by AST inspection to contain zero floating-point literals, zero \texttt{float()} calls, and zero floating-point imports. Verifies Theorem~\ref{thm:complex-all-r} in $\Z[\zeta_{r-1}]$ for $r = 2, \dots, 10$; Theorem~\ref{thm:real-rank1} for $r = 3, 5, 9, 13$ (orders $6, 20, 72, 156$) and simple tripartite graphs $G_6, G_{12}$; Theorem~\ref{thm:monomial-lift} for negacyclic representations $d = 2, 4, 8$, full matrices $A_{84}$ ($r = 7$) and $A_{220}$ ($r = 11$), and block-orthogonality for $r = 15, 19$; Theorem~\ref{thm:golden-doubling} for $(A_2, H_8)$, $P_{32}$ ($r = 4$), $P_{96}$ ($r = 12$), $P_{160}$ ($r = 20$), Pauli disjoint-support identities for $t = 1, 2, 3, 4$, full Golden pairs at $t = 1, 2$, and Belevitch mod-$9$ obstructions ($r = 34, 130, 2050, 8194, \dots$); Table~\ref{tab:coverage} skew-conference witnesses $C_4, C_8, C_{12}, C_{16}, C_{20}$; and Theorem~\ref{thm:obstructions}(3) via an exhaustive search over $\mathcal{S}_4(8)$ normalized without loss of generality by negating rows and columns in parts $2, 3, 4$ so that row $1$ of each of $B_{12}, B_{13}, B_{14}$ equals $(1, 1)$ ($0$ solutions found).
 \item \emph{High-precision numerical verification (\texttt{verify/hp\_check.py}):} $55$-digit \texttt{mpmath} eigendecompositions verifying trace and Schatten $p$-norms ($p = 1, 4/3, 3/2$) to tolerance $10^{-45}$ for Theorem~\ref{thm:complex-all-r} ($r = 2, \dots, 7$), tripartite simple graphs $G_6, G_{12}, G_{24}$, $P_{32}$, $G_{32}$, $A_{84}$, and $A_{g3}$.
 \item \emph{Adversarial test suite (\texttt{tests/test\_verify.py}):} \texttt{pytest -W error} ($12$ tests) including adversarial negative controls (sign flips, nonzero diagonal blocks, asymmetric perturbations, non-anticommuting $D_1$, skew-conference $C_4$ tested for symmetry, and mismatched $r$).
-\item \emph{Lean~4.36.0 \texttt{Init}-only formalization (\texttt{lean/}):} Built with \texttt{-DwarningAsError=true}, zero \texttt{sorry}, zero \texttt{admit}, zero \texttt{native\_decide}, and all $21$ audited theorems depending strictly on axioms within $\{\texttt{propext}, \texttt{Quot.sound}\}$ (no \texttt{Classical.choice}). Formally proves the parametric parity theorems ($2 \mid N$ and $4 \mid N$), the order-$3$ complex obstruction, the Belevitch mod-$9$ infinite family theorem, the parametric Golden Doubling identity $(A_1 \otimes H_2 + D_1 \otimes A_2)^2 = (w_1 h_2 + d_1 w_2) I$, the parametric Monomial-Hadamard block-lift symmetry and orthogonality theorem for arbitrary $(r, q, m, d)$, kernel-checked $A_6$ and $P_{32}$, and all $2 \times 2$ block lemmas underlying the $\mathcal{S}_4(8)$ obstruction.
+\item \emph{Lean~4.36.0 \texttt{Init}-only formalization (\texttt{lean/}):} Built with \texttt{-DwarningAsError=true}, zero \texttt{sorry}, zero \texttt{admit}, zero \texttt{native\_decide}, and all $22$ audited theorems depending strictly on axioms within $\{\texttt{propext}, \texttt{Quot.sound}\}$ (no \texttt{Classical.choice}). Formally proved in Lean~4 are: the parametric real parity theorems ($2 \mid N$ and $4 \mid N$ of Theorem~\ref{thm:obstructions}(2)); the order-$3$ complex obstruction (Theorem~\ref{thm:obstructions}(1)); the Belevitch mod-$9$ infinite family theorem ($3 \parallel (2^{t+1} + 1)$ for all $t = 6k, 6k + 4$); the parametric Golden Doubling algebraic identity $(A_1 \otimes H_2 + D_1 \otimes A_2)^2 = (w_1 h_2 + d_1 w_2) I$ for arbitrary commuting/anticommuting matrix tuples $(A_1, D_1, A_2, H_2)$ (specialized to $H_2 = H_8$ to prove $P_{32}^2 = 24 I_{32}$); the parametric Monomial-Hadamard block-lift symmetry and orthogonality theorem for arbitrary $(r, q, m, d)$ (covering the core algebra of Theorems~\ref{thm:real-rank1} and~\ref{thm:monomial-lift}); kernel-checked $A_6$, $(A_2, H_8)$, $P_{32}$, and $2 \times 2$ Pauli and $J_2$ identities; and the three $2 \times 2$ block lemmas underlying Cases~1, 2, and~3 of the $\mathcal{S}_4(8)$ obstruction. (The asymptotic PNT reduction of Proposition~\ref{prop:asymptotics}, the complex DFT instantiation of Lemma~\ref{lem:rank1-principle}, the general-$t$ Pauli family, and the outer graph-case assembly of $\mathcal{S}_4(8)$ are proved analytically in the manuscript and checked across finite instances in Python.)
 \end{enumerate}
 
 \section{Open Questions}
@@ -475,17 +529,42 @@ Two natural problems remain open following our resolution of $c_r, h_r$ for all 
 \item \emph{Minimum symmetric order for $r = 4$:} Theorem~\ref{thm:obstructions}(3) rules out $m \in \{1, 2, 3\}$ ($n \in \{4, 8, 12\}$) in $\mathcal{S}_4$, while $P_{32}$ attains $m = 8$ ($n = 32$). Does an equality matrix exist in $\mathcal{S}_4(16)$ ($m = 4$)?
 \end{enumerate}
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{12}
 
 \bibitem{Belevitch1950}
 V.~Belevitch,
 \emph{Theory of $2n$-terminal networks with applications to conference telephony},
 Electr.\ Commun.\ \textbf{27} (1950), pp.\ 231 to 244.
 
+\bibitem{Butson1962}
+A.~T.~Butson,
+\emph{Generalized Hadamard matrices},
+Proc.\ Amer.\ Math.\ Soc.\ \textbf{13} (1962), pp.\ 894 to 898.
+
+\bibitem{CraigenKharaghani2006}
+R.~Craigen and H.~Kharaghani,
+\emph{Hadamard matrices and Hadamard designs},
+in \emph{Handbook of Combinatorial Designs}, 2nd ed., C.~J.~Colbourn and J.~H.~Dinitz (eds.), Chapman and Hall/CRC, 2006, pp.\ 273 to 280.
+
+\bibitem{Davenport2000}
+H.~Davenport,
+\emph{Multiplicative Number Theory}, 3rd ed., revised by H.~L.~Montgomery,
+Graduate Texts in Mathematics \textbf{74}, Springer, New York, 2000.
+
+\bibitem{GeramitaSeberry1979}
+A.~V.~Geramita and J.~Seberry,
+\emph{Orthogonal Designs: Quadratic Forms and Hadamard Matrices},
+Lecture Notes in Pure and Applied Mathematics \textbf{45}, Marcel Dekker, New York, 1979.
+
 \bibitem{Gutman1978}
 I.~Gutman,
 \emph{The energy of a graph},
 Ber.\ Math.-Stat.\ Sekt.\ Forschungszent.\ Graz \textbf{103} (1978), pp.\ 1 to 22.
+
+\bibitem{IoninKharaghani2006}
+Y.~J.~Ionin and H.~Kharaghani,
+\emph{Balanced generalized weighing matrices and conference matrices},
+in \emph{Handbook of Combinatorial Designs}, 2nd ed., C.~J.~Colbourn and J.~H.~Dinitz (eds.), Chapman and Hall/CRC, 2006, pp.\ 306 to 313.
 
 \bibitem{KoolenMoulton2001}
 J.~H.~Koolen and V.~Moulton,

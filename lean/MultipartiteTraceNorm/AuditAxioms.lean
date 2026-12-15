@@ -23,3 +23,4 @@ open MultipartiteTraceNorm
 #print axioms mat2_hadamard_or_rank1
 #print axioms mat2_hadamard_times_sign_vec
 #print axioms mat2_hadamard_triple_not_skew
+#print axioms mat2_hadamard_prod_nonzero

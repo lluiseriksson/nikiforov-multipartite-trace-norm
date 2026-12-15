@@ -62,6 +62,6 @@ jobs:
                   axioms = {a.strip() for a in m.group(1).split(",") if a.strip()}
                   extra = axioms - allowed
                   assert not extra, f"Disallowed axioms {extra} in: {line}"
-          assert count >= 21, f"Expected >= 21 audited theorems, got {count}"
+          assert count >= 22, f"Expected >= 21 audited theorems, got {count}"
           print(f"LEAN_AXIOM_AUDIT_PASS ({count} theorems)")
           PY

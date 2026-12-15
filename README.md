@@ -9,7 +9,7 @@ Companion verification and formalization repository for the paper *"Maximal Trac
 1. **Exact Zero-Float Verifier** (`verify/verify_zero_float.py`): Pure exact integer and cyclotomic polynomial arithmetic (`AST = (0, 0, 0)`).
 2. **High-Precision Numerical Audit** (`verify/hp_check.py`): 55-digit `mpmath` eigenvalue and Schatten `p`-norm checks (`tol = 1e-45`).
 3. **Adversarial Test Suite** (`tests/test_verify.py`): `pytest -W error` covering all theorems and negative controls.
-4. **Lean 4.36.0 `Init`-Only Formalization** (`lean/`): Built with `-DwarningAsError=true`, zero `sorry`/`admit`/`native_decide`, all 21 audited theorems strictly within `{propext, Quot.sound}`.
+4. **Lean 4.36.0 `Init`-Only Formalization** (`lean/`): Built with `-DwarningAsError=true`, zero `sorry`/`admit`/`native_decide`, all 22 audited theorems strictly within `{propext, Quot.sound}`.
 5. **Manuscript** (`paper/main.tex`): Clean `pdflatex` build with zero warnings, overfull, or underfull boxes.
 
 ## Reproducing All Checks

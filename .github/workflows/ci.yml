@@ -1,0 +1,67 @@
+name: Verification and Formalization CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  python-verification:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Python verification dependencies
+        run: python -m pip install --upgrade pip mpmath pytest
+      - name: Layer 1 - Exact zero-float verifier
+        run: python verify/verify_zero_float.py
+      - name: Layer 2 - 55-digit mpmath verification
+        run: python verify/hp_check.py
+      - name: Layer 3 - Pytest adversarial suite
+        run: pytest -W error -v tests/test_verify.py
+
+  lean-formalization:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan and Lean 4.36.0
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Layer 4 - Build Lean 4.36.0 Init-only and audit axioms
+        working-directory: lean
+        run: |
+          lake build
+          python3 - << 'PY'
+          import pathlib, re, subprocess, sys
+
+          # Ensure zero sorry/admit/native_decide in lean source
+          for path in pathlib.Path("MultipartiteTraceNorm").glob("*.lean"):
+              txt = path.read_text(encoding="utf-8")
+              for banned in ("sorry", "admit", "native_decide"):
+                  if re.search(rf"\b{banned}\b", txt):
+                      sys.exit(f"Banned token {banned} found in {path}")
+
+          proc = subprocess.run(
+              ["lake", "env", "lean", "MultipartiteTraceNorm/AuditAxioms.lean"],
+              check=True, capture_output=True, text=True
+          )
+          print(proc.stdout)
+          allowed = {"propext", "Quot.sound"}
+          count = 0
+          for line in proc.stdout.splitlines():
+              if "does not depend on any axioms" in line:
+                  count += 1
+              elif "depends on axioms:" in line:
+                  count += 1
+                  m = re.search(r"\[(.*)\]", line)
+                  assert m, f"Could not parse axiom line: {line}"
+                  axioms = {a.strip() for a in m.group(1).split(",") if a.strip()}
+                  extra = axioms - allowed
+                  assert not extra, f"Disallowed axioms {extra} in: {line}"
+          assert count >= 21, f"Expected >= 21 audited theorems, got {count}"
+          print(f"LEAN_AXIOM_AUDIT_PASS ({count} theorems)")
+          PY

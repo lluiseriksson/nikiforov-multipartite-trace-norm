@@ -1,0 +1,7 @@
+name = "MultipartiteTraceNorm"
+version = "0.1.0"
+defaultTargets = ["MultipartiteTraceNorm"]
+
+[[lean_lib]]
+name = "MultipartiteTraceNorm"
+moreLeanArgs = ["-DwarningAsError=true"]

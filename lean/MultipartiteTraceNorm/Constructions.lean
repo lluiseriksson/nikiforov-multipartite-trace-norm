@@ -1,6 +1,6 @@
 /-
   MultipartiteTraceNorm/Constructions.lean
-  Kernel-checked exact finite constructions and obstructions (ZERO native_decide, ZERO sorry).
+  Kernel-checked exact finite constructions and obstructions.
   Author: Lluis Eriksson
 -/
 import MultipartiteTraceNorm.Basic
